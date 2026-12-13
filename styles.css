@@ -3,6 +3,14 @@
    Estética basada en casanovadelmonjo.com
    ========================================================================== */
 
+@font-face {
+  font-family: 'Vectis';
+  src: url('fonts/VectisW01-Regular.ttf') format('truetype');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --bg-cream: #FFFAF5;
   --bg-stone: #E6E5E0;
@@ -15,7 +23,7 @@
   --color-black: #000000;
   --color-whatsapp: #25D366;
 
-  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-display: 'Vectis', 'Cormorant Garamond', Georgia, serif;
   --font-body: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-script: 'Alex Brush', cursive;
 
@@ -192,15 +200,17 @@ h3 {
   justify-content: space-between;
   transition: background-color var(--transition), border-color var(--transition);
   border-bottom: 1px solid transparent;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.42), transparent);
 }
 
 .site-header.is-scrolled {
+  background: var(--bg-cream);
   background-color: var(--bg-cream);
   border-bottom-color: var(--color-accent-soft);
 }
 
 .site-header__logo img {
-  height: 46px;
+  height: 76px;
   width: auto;
 }
 
@@ -1044,6 +1054,10 @@ h3 {
 }
 
 @media (max-width: 640px) {
+  .site-header__logo img {
+    height: 52px;
+  }
+
   .site-header__nav {
     display: none;
   }
