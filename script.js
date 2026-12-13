@@ -53,18 +53,15 @@
     updateHeader();
   }
 
-  // 3. Lightbox gallery for La Sirenita
+  // 3. Lightbox gallery for La Sirenita (7 fotos más relevantes, sin ángulos repetidos)
   const sirenitaPhotos = [
     { src: 'images/sirenita/sirenita-general.jpg', caption: 'La Sirenita · Vista general desde el sofá' },
     { src: 'images/sirenita/sirenita-dormitorio.jpg', caption: 'La Sirenita · Dormitorio con cama doble' },
     { src: 'images/sirenita/sirenita-cocina-1.jpg', caption: 'La Sirenita · Cocina completa desde el comedor' },
-    { src: 'images/sirenita/sirenita-cocina-2.jpg', caption: 'La Sirenita · Cocina con ventana al jardín' },
     { src: 'images/sirenita/sirenita-comedor.jpg', caption: 'La Sirenita · Mesa de comedor con vistas al jardín' },
     { src: 'images/sirenita/sirenita-bano.jpg', caption: 'La Sirenita · Baño completo y privado' },
-    { src: 'images/sirenita/sirenita-patio-1.jpg', caption: 'La Sirenita · Entrada al patio y terracita' },
-    { src: 'images/sirenita/sirenita-patio-2.jpg', caption: 'La Sirenita · Terracita exterior' },
-    { src: 'images/sirenita/sirenita-patio-montanas-1.jpg', caption: 'La Sirenita · Vistas a las montañas desde el patio' },
-    { src: 'images/sirenita/sirenita-patio-montanas-2.jpg', caption: 'La Sirenita · Entorno y montañas del Montseny' }
+    { src: 'images/sirenita/sirenita-patio-1.jpg', caption: 'La Sirenita · Terracita privada junto a la barbacoa' },
+    { src: 'images/sirenita/sirenita-patio-montanas-1.jpg', caption: 'La Sirenita · Vistas a las montañas desde el patio' }
   ];
 
   const lightbox = document.getElementById('lightbox');
